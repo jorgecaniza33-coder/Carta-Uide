@@ -1,0 +1,242 @@
+
+/* CONFIGURACIÓN GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f4efe5;
+    color: #403c34;
+    font-family: Georgia, 'Times New Roman', serif;
+    line-height: 1.8;
+}
+
+.container {
+    width: 100%;
+    max-width: 850px;
+    margin: auto;
+    padding: 30px 24px;
+}
+
+
+/* PORTADA */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+    animation: appear 1.2s ease;
+}
+
+.decoration {
+    font-size: 45px;
+    color: #9b896b;
+    margin-bottom: 25px;
+}
+
+.university {
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #82745e;
+    margin-bottom: 12px;
+}
+
+.semester {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #a18e70;
+    margin-bottom: 30px;
+}
+
+h1 {
+    max-width: 650px;
+    font-size: clamp(35px, 6vw, 55px);
+    font-weight: normal;
+    line-height: 1.2;
+}
+
+.separator {
+    width: 70px;
+    height: 1px;
+    background-color: #a18e70;
+    margin: 30px auto;
+}
+
+.subtitle {
+    color: #82745e;
+    font-size: 16px;
+    font-style: italic;
+}
+
+
+/* BOTÓN */
+
+.read-button {
+    margin-top: 45px;
+    padding: 13px 28px;
+    border: 1px solid #a18e70;
+    background: transparent;
+    color: #514b40;
+    border-radius: 30px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.read-button:hover {
+    background-color: #e8e0d2;
+    transform: translateY(-3px);
+}
+
+.read-button span {
+    margin-left: 8px;
+}
+
+
+/* CUERPO DE LA CARTA */
+
+.letter {
+    background-color: #fffdf8;
+    padding: clamp(25px, 7vw, 65px);
+    border: 1px solid #e5ddce;
+    box-shadow: 0 12px 35px rgba(70, 60, 45, 0.06);
+    border-radius: 4px;
+
+    opacity: 0;
+    transform: translateY(25px);
+    transition: opacity 1s ease, transform 1s ease;
+}
+
+.letter.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.letter p {
+    font-size: 16px;
+    line-height: 2;
+    margin-bottom: 22px;
+    text-align: justify;
+}
+
+.greeting {
+    font-size: 19px !important;
+    font-weight: bold;
+    color: #655944;
+    margin-bottom: 30px !important;
+}
+
+
+/* FIRMA */
+
+.signature {
+    margin-top: 55px;
+    text-align: right;
+}
+
+.signature p {
+    margin-bottom: 5px;
+    text-align: right;
+}
+
+.signature span {
+    font-size: 38px;
+    font-style: italic;
+    color: #8b806b;
+}
+
+
+/* PIE DE PÁGINA */
+
+.footer {
+    text-align: center;
+    padding: 65px 20px 35px;
+    color: #82745e;
+}
+
+.footer-decoration {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.footer p {
+    font-style: italic;
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+.footer span {
+    display: block;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.back-link {
+    color: #82745e;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+
+/* ANIMACIONES */
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* ADAPTACIÓN A CELULARES */
+
+@media (max-width: 600px) {
+
+    .container {
+        padding: 12px;
+    }
+
+    .hero {
+        min-height: 75vh;
+        padding: 40px 12px;
+    }
+
+    .university {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .letter {
+        padding: 25px 20px;
+    }
+
+    .letter p {
+        font-size: 15px;
+        line-height: 1.9;
+    }
+
+}
